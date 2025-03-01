@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-poppins: 'Poppins', sans-serif;
+  --font-nunito-sans: 'Nunito Sans', sans-serif;
+}
+
+/* Configuração global das fontes */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-poppins) !important;
+}
+
+p, div, span {
+  font-family: var(--font-nunito-sans) !important;
+}
+
+* {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+table {
+  width: 100%;
+  table-layout: fixed;
+}
+
+td, th {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
